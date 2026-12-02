@@ -138,16 +138,7 @@ const initMemberMap=()=>{
     "michael ehrenstein":"./assets/mike-ehrenstein.png"
   };
 
-  const fallbackMembers=[
-    {name:"Prof Caroline Gordon",role:"Founding and Clinical Leadership",hospital:"University Hospitals Birmingham",city:"Birmingham",lat:52.4862,lng:-1.8904,photo:""},
-    {name:"Prof David Isenberg",role:"Senior Advisor",hospital:"University College London Hospital",city:"London",lat:51.5072,lng:-0.1276,photo:""},
-    {name:"Professor Edward Vital",role:"BILAG Chair",hospital:"Leeds Teaching Hospitals",city:"Leeds",lat:53.8008,lng:-1.5491,photo:""},
-    {name:"Dr Jane Hollis",role:"Trials Lead",hospital:"Manchester Royal Infirmary",city:"Manchester",lat:53.4808,lng:-2.2426,photo:""},
-    {name:"Dr Alex Dunn",role:"Education Lead",hospital:"Royal Victoria Infirmary",city:"Newcastle",lat:54.9783,lng:-1.6178,photo:""},
-    {name:"Dr Sarah Blake",role:"Biologics Register Team",hospital:"University Hospital Southampton",city:"Southampton",lat:50.9097,lng:-1.4044,photo:""},
-    {name:"Dr Moira Kelly",role:"Clinical Network Member",hospital:"Queen Elizabeth University Hospital",city:"Glasgow",lat:55.8642,lng:-4.2518,photo:""},
-    {name:"Dr Ciaran Byrne",role:"Collaborative Research Member",hospital:"Belfast City Hospital",city:"Belfast",lat:54.5973,lng:-5.9301,photo:""}
-  ];
+  const fallbackMembers=[];
 
   const state={members:[...fallbackMembers],userLocation:null};
   const form=document.getElementById("expert-search-form");
@@ -326,7 +317,7 @@ const initMemberMap=()=>{
         status.textContent=`Loaded ${clean.length} members from the BILAG directory.`;
       }
     }catch(_err){
-      status.textContent="Using fallback sample members. Add assets/bilag-members.json for the full list.";
+      status.textContent="The member directory could not be loaded. Please refresh the page.";
     }
     showDefault();
   };
@@ -378,12 +369,7 @@ const initTrialMap=()=>{
     {name:"STRATIFY-LUPUS",phase:"Biomarker-stratified trial",status:"Recruiting",hospital:"University College London Hospital",city:"London",lat:51.5072,lng:-0.1276,aim:"To evaluate whether a serum biomarker can identify patients with SLE most likely to benefit from belimumab following B cell depletion therapy (rituximab).",criteria:"Adults with moderate-to-severe SLE and planned rituximab (the biomarker assay will be performed at UCL but will not delay rituximab treatment).",agents:"Rituximab followed by belimumab versus rituximab followed by placebo.",logo:"./assets/UCL Logo.png",logoAlt:"UCL",trialLogo:"./assets/stratify-lupus-logo.png",trialLogoAlt:"STRATIFY lupus",institutionLabel:"Coordinating institution",institutionName:"University College London",locationLabel:"Coordinating centre"}
   ];
 
-  const regionalHubs=[
-    {name:"Newcastle Trial Hub",phase:"Site preparation",status:"Opening soon",hospital:"Freeman Hospital",city:"Newcastle upon Tyne",lat:55.00257,lng:-1.59318,aim:"To expand regional recruitment into multicentre lupus interventional and translational studies.",criteria:"Adults with confirmed SLE suitable for screening into active BILAG-affiliated studies.",agents:"Agent selection aligned to currently active BILAG portfolio protocols at time of enrolment."},
-    {name:"South Coast SLE Trial Unit",phase:"Early phase",status:"Recruiting",hospital:"University Hospital Southampton",city:"Southampton",lat:50.9097,lng:-1.4044,aim:"To evaluate early-phase therapeutic approaches for immune modulation in systemic lupus.",criteria:"Adults with active SLE meeting protocol laboratory, organ involvement, and treatment-history criteria.",agents:"Protocol-dependent investigational immune-modulating agents under early-phase governance."},
-    {name:"Scottish Lupus Trial Node",phase:"Clinical studies",status:"Active",hospital:"Queen Elizabeth University Hospital",city:"Glasgow",lat:55.8642,lng:-4.2518,aim:"To support national trial access and harmonised disease activity measurement in Scottish centres.",criteria:"Patients with confirmed SLE eligible for active interventional or observational trial pathways.",agents:"Portfolio-dependent biologic and conventional immunosuppressive study regimens."},
-    {name:"Northern Ireland Collaboration Site",phase:"Registry-linked studies",status:"Active",hospital:"Belfast City Hospital",city:"Belfast",lat:54.5973,lng:-5.9301,aim:"To integrate registry and trial workflows for improved regional lupus trial participation.",criteria:"Adults with SLE under specialist care with consent for registry linkage and protocol screening.",agents:"Registry-linked therapeutic cohorts including biologic and standard-care comparators."}
-  ];
+  const regionalHubs=[];
 
   const state={activeTrials,regionalHubs,referralCentres:[],userLocation:null};
   const defaultTrustLogo="./assets/NHS Logo.png";
