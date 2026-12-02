@@ -477,10 +477,9 @@ body[data-show-beta-warning="false"] .site-warning-banner{display:none}
 @media (max-width:1080px){
   .nav-link,.dropdown-toggle{padding:.45rem .6rem;font-size:.9rem}
 }
-@media (max-width:960px){
-  .container{width:min(1200px,calc(100% - 2rem))}
-  .section{padding:2.25rem 0 3rem}
-  .menu-toggle{display:inline-flex}
+/* Collapse the main menu into the Menu button below 1240px */
+@media (max-width:1239px){
+  .menu-toggle{display:inline-flex;margin-left:auto}
   nav{position:static}
   .nav-list{
     display:none;
@@ -508,6 +507,10 @@ body[data-show-beta-warning="false"] .site-warning-banner{display:none}
   .nav-dropdown:hover > .dropdown-menu,
   .nav-dropdown:focus-within > .dropdown-menu{display:none}
   .nav-dropdown.open > .dropdown-menu{display:block}
+}
+@media (max-width:960px){
+  .container{width:min(1200px,calc(100% - 2rem))}
+  .section{padding:2.25rem 0 3rem}
 
   .home-hero{grid-template-columns:1fr;gap:1.5rem;padding:1.5rem 0 1.5rem}
   .home-grid,.card-grid-2,.cards.two,.cards.three,.expert-layout,.publication-grid,
