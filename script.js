@@ -744,7 +744,7 @@ if(publicationList){
     {
       url:"https://pubmed.ncbi.nlm.nih.gov/15814577/",
       title:"BILAG 2004. Development and initial validation of an updated version of the British Isles Lupus Assessment Group's disease activity index for patients with systemic lupus erythematosus",
-      authors:"D A Isenberg et al.",
+      authors:"David A Isenberg et al.",
       journal:"Rheumatology (Oxford)",
       date:"2005 Jul"
     },
@@ -786,7 +786,7 @@ if(publicationList){
     {
       url:"https://pubmed.ncbi.nlm.nih.gov/17519277/",
       title:"BILAG-2004 index captures systemic lupus erythematosus disease activity better than SLEDAI-2000",
-      authors:"C-S Yee et al.",
+      authors:"Chee-Seng Yee et al.",
       journal:"Annals of the Rheumatic Diseases",
       date:"2008 Jun"
     },
