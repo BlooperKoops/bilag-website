@@ -587,3 +587,20 @@ main:focus{outline:none}
 .member-org{font-size:.86rem;color:var(--muted);line-height:1.35}
 @media (max-width:960px){.member-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.member-list{grid-template-columns:1fr}}
+
+/* Advanced Course: key facts and agenda (education-events page) */
+.event-facts{margin:0 0 1rem;padding-left:1.1rem}
+.event-facts li{margin-bottom:.35rem}
+.agenda{margin-top:1.4rem;border-top:1px solid var(--line);padding-top:1rem}
+.agenda summary{cursor:pointer;font-weight:600;color:var(--primary-strong)}
+.agenda h4{margin:1.2rem 0 .5rem}
+.table-wrap{overflow-x:auto}
+.agenda-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.agenda-table th,.agenda-table td{text-align:left;vertical-align:top;padding:.5rem .6rem;border-bottom:1px solid var(--line)}
+.agenda-table th{background:var(--soft);color:var(--primary-strong)}
+.agenda-table td:first-child{white-space:nowrap;color:var(--muted)}
+.sponsor-note{margin-top:1rem}
+.agenda-table{table-layout:fixed}
+.agenda-table th:nth-child(1){width:8.5rem}
+.agenda-table th:nth-child(2){width:45%}
+@media (max-width:640px){.agenda-table th:nth-child(1){width:6.5rem}.agenda-table{font-size:.85rem}}
