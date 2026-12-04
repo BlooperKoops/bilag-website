@@ -590,7 +590,7 @@ const initTrialMap=()=>{
         img.alt=`${site.hospital} icon`;
       };
       const copy=document.createElement("div");
-      copy.innerHTML=`<h4>${site.hospital}</h4><p>City: ${site.city}</p><p>BILAG members: ${site.memberCount||0}</p><p>Status: Active clinical trial and referral centre</p>`;
+      copy.innerHTML=`<h4>${site.hospital}</h4><p>City: ${site.city}</p><p>BILAG ${(site.memberNames||[]).length===1?"member":"members"}: ${(site.memberNames||[]).length?(site.memberNames||[]).map((n)=>String(n).replace(/^(Dr|Prof|Professor)\.\s*/,"$1 ").replace(/[&<>"]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]))).join(", "):(site.memberCount||0)}</p><p>Status: Active clinical trial and referral centre</p>`;
       if(typeof item.distance==="number"){
         const dist=document.createElement("span");
         dist.className="distance-pill";
