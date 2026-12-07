@@ -728,6 +728,34 @@ const publicationList=document.getElementById("publication-list");
 if(publicationList){
   const publications=[
     {
+      url:"https://pubmed.ncbi.nlm.nih.gov/42971234/",
+      title:"Effect of ethnicity on response to treatment escalation in patients with systemic lupus erythematosus from the British Isles Lupus Assessment Group Biologics Register (BILAG-BR): a longitudinal cohort study",
+      authors:"Sarah Dyball et al.",
+      journal:"Lancet Rheumatology",
+      date:"2026 Dec"
+    },
+    {
+      url:"https://pubmed.ncbi.nlm.nih.gov/42873589/",
+      title:"Long-term comparative outcomes of rituximab and belimumab in lupus patients",
+      authors:"Iftach Sagy et al.",
+      journal:"Rheumatology (Oxford)",
+      date:"2026 Oct"
+    },
+    {
+      url:"https://pubmed.ncbi.nlm.nih.gov/42336388/",
+      title:"The 2026 British Society for Rheumatology guideline for the management of children, young people and adults with systemic lupus erythematosus",
+      authors:"Md Yuzaiful Md Yusof et al.",
+      journal:"Rheumatology (Oxford)",
+      date:"2026 Jun"
+    },
+    {
+      url:"https://pubmed.ncbi.nlm.nih.gov/35077529/",
+      title:"Easy-BILAG: a new tool for simplified recording of SLE disease activity using BILAG-2004 index",
+      authors:"Lucy M Carter et al.",
+      journal:"Rheumatology (Oxford)",
+      date:"2022 Oct"
+    },
+    {
       url:"https://pubmed.ncbi.nlm.nih.gov/15814577/",
       title:"BILAG 2004. Development and initial validation of an updated version of the British Isles Lupus Assessment Group's disease activity index for patients with systemic lupus erythematosus",
       authors:"David A Isenberg et al.",
