@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BILAG//Advanced Course on SLE 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bilag-advanced-course-2027@bilag.co.uk
+DTSTAMP:20261207T160000Z
+DTSTART:20270205T130000Z
+DTEND:20270206T161500Z
+SUMMARY:2027 BILAG Advanced Course on SLE
+LOCATION:The Milner Hotel\, Station Road\, York YO24 1AA
+DESCRIPTION:Two-day BILAG Advanced Course on SLE. Arrival and registrati
+ on from 13:00 on Friday 5 February\; the course closes at 16:15 on Saturd
+ ay 6 February.\n\n
+ Register: https://webstore.ncl.ac.uk/conferences-and-events/faculty-of-medi
+ cal-sciences/nutcri/bilag-2027-advanced-course-on-sle\nProgramme: https://b
+ ilag.co.uk/education-events.html
+URL:https://bilag.co.uk/education-events.html
+END:VEVENT
+END:VCALENDAR

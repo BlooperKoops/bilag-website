@@ -615,3 +615,13 @@ main:focus{outline:none}
 .notfound-links{padding-left:1.1rem;margin:0}
 .notfound-links li{margin-bottom:.45rem}
 .notfound-links a{color:var(--primary-strong);text-decoration:underline;text-underline-offset:2px}
+.card .cta-row + .event-calendar{margin:1.1rem 0 0;font-size:.95rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+.event-calendar svg{width:18px;height:18px;color:var(--primary-strong);flex:none}
+.event-calendar a,.card .event-calendar + .event-contact a{color:var(--primary-strong);text-decoration:underline;text-underline-offset:2px}
+.card .event-calendar + .event-contact{margin:.5rem 0 0;font-size:.95rem}
+.privacy{max-width:760px}
+.privacy h2{font-size:1.25rem;margin:1.8rem 0 .6rem}
+.privacy li{margin-bottom:.5rem}
+.privacy a,.footer-bottom a{text-decoration:underline;text-underline-offset:2px}
+.privacy a{color:var(--primary-strong)}
+.footer-bottom a{color:inherit}
