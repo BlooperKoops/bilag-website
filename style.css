@@ -611,3 +611,7 @@ main:focus{outline:none}
 .card .cta-row + .event-contact{margin:1.25rem 0 0;font-size:.95rem}
 .event-contact a{color:var(--primary-strong);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
 .sponsor-note + .sponsor-note{margin-top:.5rem}
+.notfound-heading{margin:2.25rem 0 .75rem;font-size:1.2rem}
+.notfound-links{padding-left:1.1rem;margin:0}
+.notfound-links li{margin-bottom:.45rem}
+.notfound-links a{color:var(--primary-strong);text-decoration:underline;text-underline-offset:2px}
