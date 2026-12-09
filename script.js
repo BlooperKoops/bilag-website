@@ -260,7 +260,7 @@ const initMemberMap=()=>{
       if(/jack arnold/i.test(m.name)) img.style.objectPosition="50% 16%";
       img.loading="lazy";
       const copy=document.createElement("div");
-      copy.innerHTML=`<h4>${m.name}</h4><p>Role: ${m.role}</p><p>Hospital: ${m.hospital}</p><p>Location: ${m.city}</p>`;
+      copy.innerHTML=`<h3 class="h4">${m.name}</h3><p>Role: ${m.role}</p><p>Hospital: ${m.hospital}</p><p>Location: ${m.city}</p>`;
       if(typeof item.distance==="number"){
         const dist=document.createElement("span");
         dist.className="distance-pill";
@@ -590,7 +590,7 @@ const initTrialMap=()=>{
         img.alt=`${site.hospital} icon`;
       };
       const copy=document.createElement("div");
-      copy.innerHTML=`<h4>${site.hospital}</h4><p>City: ${site.city}</p><p>BILAG ${(site.memberNames||[]).length===1?"member":"members"}: ${(site.memberNames||[]).length?(site.memberNames||[]).map((n)=>String(n).replace(/^(Dr|Prof|Professor)\.\s*/,"$1 ").replace(/[&<>"]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]))).join(", "):(site.memberCount||0)}</p><p>Status: Active clinical trial and referral centre</p>`;
+      copy.innerHTML=`<h3 class="h4">${site.hospital}</h3><p>City: ${site.city}</p><p>BILAG ${(site.memberNames||[]).length===1?"member":"members"}: ${(site.memberNames||[]).length?(site.memberNames||[]).map((n)=>String(n).replace(/^(Dr|Prof|Professor)\.\s*/,"$1 ").replace(/[&<>"]/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]))).join(", "):(site.memberCount||0)}</p><p>Status: Active clinical trial and referral centre</p>`;
       if(typeof item.distance==="number"){
         const dist=document.createElement("span");
         dist.className="distance-pill";
@@ -885,7 +885,7 @@ if(publicationList){
         j.textContent=pub.journal;
         meta.appendChild(j);
       }
-      const h=document.createElement("h4");
+      const h=document.createElement("h3");h.className="h4";
       h.textContent=pub.title || toDomain(pub.url);
       const author=document.createElement("p");
       author.className="publication-authors";
