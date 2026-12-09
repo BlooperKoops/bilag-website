@@ -625,3 +625,8 @@ main:focus{outline:none}
 .privacy a,.footer-bottom a{text-decoration:underline;text-underline-offset:2px}
 .privacy a{color:var(--primary-strong)}
 .footer-bottom a{color:inherit}
+.page-intro .eyebrow a{color:inherit;text-decoration:none}
+.page-intro .eyebrow a:hover{text-decoration:underline}
+.card-title-link{color:inherit;text-decoration:none}
+.card-title-link:hover{color:var(--primary-strong);text-decoration:underline}
+@media (min-width:1240px){.dropdown-menu a{white-space:nowrap}}
